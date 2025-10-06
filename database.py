@@ -3,7 +3,7 @@ import os
 from typing import Generator
 from pymongo import MongoClient
 
-MONGODB_URI = os.getenv("mongodb+srv://ronald_user:Ronald123456@cluster0.bf7pafp.mongodb.net/")  # ej: "mongodb+srv://user:pass@cluster0.xxxx.mongodb.net/"
+MONGODB_URI = os.getenv("mongodb+srv://ronald_user:Ronald123456@cluster0.bf7pafp.mongodb.net/")  
 DB_NAME = os.getenv("DB_NAME", "api-20v")
 
 _client: MongoClient | None = None
